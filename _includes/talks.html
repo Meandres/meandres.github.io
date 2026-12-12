@@ -1,0 +1,22 @@
+{%- comment -%}
+  Invited talks, one line per project:
+  Project: venue, date, links | venue, date, links
+  Data: _data/talks.yml
+{%- endcomment -%}
+<ul class="talks">
+{%- for p in site.data.talks %}
+  <li>
+    <strong>{{ p.project }}:</strong>
+    {%- for t in p.talks %}
+    <span class="talk">
+      <a href="{{ t.venue_url }}">{{ t.venue }}</a>, {{ t.date | date: "%b %Y" }}
+      {%- for l in t.links -%}
+        {%- if l.url contains '://' -%}{%- assign u = l.url -%}{%- else -%}{%- assign u = l.url | relative_url -%}{%- endif -%}
+        , <a href="{{ u }}">{{ l.name | downcase }}</a>
+      {%- endfor -%}
+    </span>
+    {%- unless forloop.last %} | {% endunless -%}
+    {%- endfor %}
+  </li>
+{%- endfor %}
+</ul>

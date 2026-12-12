@@ -1,0 +1,1 @@
+{% if include.links %}<span class="links">{% for l in include.links %}{% if l.url contains '://' %}{% assign u = l.url %}{% else %}{% assign u = l.url | relative_url %}{% endif %}<a href="{{ u }}">{{ l.name }}</a>{% endfor %}</span>{% endif %}

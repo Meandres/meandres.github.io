@@ -1,0 +1,9 @@
+# Navigation bar, in display order.
+- title: "Research"
+  url: "/"
+- title: "Teaching & advising"
+  url: "/teaching/"
+- title: "Education"
+  url: "/education/"
+- title: "Misc"
+  url: "/misc/"

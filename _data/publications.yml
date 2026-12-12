@@ -1,0 +1,35 @@
+# Peer-reviewed publications, newest first.
+# Mark equal contribution with a trailing "*" on author names.
+# The title links to the first entry of `links`.
+# `area` is "db" or "sys" and sets the colored tag next to the venue.
+
+- title: "Should Your Database Systems Use Hardware-Assisted Memory Safety Extensions in Production?"
+  authors: ["Ilya Meignan--Masson*", "Martin Fink*", "Masanori Misono", "Dimitrios Stavrakakis", "Pramod Bhatotia"]
+  venue: "SIGMOD"
+  area: db
+  year: 2027
+  links:
+    - { name: "Paper", url: "https://dl.acm.org/doi/10.1145/3856373" }
+    - { name: "Full version", url: "https://dse.in.tum.de/wp-content/uploads/2026/09/memsafedb_sigmod27_preprint.pdf" }
+    - { name: "Code", url: "https://github.com/TUM-DSE/memsafedb" }
+
+- title: "uCache: A Customizable Unikernel-based IO Cache"
+  authors: ["Ilya Meignan--Masson", "Masanori Misono", "Viktor Leis", "Pramod Bhatotia"]
+  venue: "FAST"
+  area: sys
+  year: 2026
+  links:
+    - { name: "Paper", url: "https://dse.in.tum.de/wp-content/uploads/2026/02/uCache-fast-26.pdf" }
+    - { name: "Slides", url: "/pdfs/fast26_ucache_slides.pdf" }
+    - { name: "Code", url: "https://github.com/TUM-DSE/uCache" }
+
+- title: "MorphOS: An Extensible Networked Operating System"
+  authors: ["Peter Okelmann", "Ilya Meignan--Masson", "Masanori Misono", "Pramod Bhatotia"]
+  venue: "CoNEXT"
+  area: sys
+  year: 2025
+  award: "Best Paper Award finalist"
+  links:
+    - { name: "Paper", url: "https://dse.in.tum.de/wp-content/uploads/2025/10/MorphOS-CoNEXT-2025.pdf" }
+    - { name: "Slides", url: "/pdfs/conext25_morphos_slides.pdf" }
+    - { name: "Code", url: "https://github.com/TUM-DSE/morphos" }

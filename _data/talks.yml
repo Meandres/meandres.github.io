@@ -1,0 +1,14 @@
+# Invited talks, grouped by project. Newest project first; talks in chronological order.
+
+- project: "uCache"
+  talks:
+    - date: 2026-02-27
+      venue: SouthBaySystems
+      venue_url: "https://southbaysystems.xyz/"
+      links:
+        - { name: "Recording", url: "https://www.youtube.com/watch?v=8j1Dqi2M_pI" }
+    - date: 2026-05-21
+      venue: TUMuchData
+      venue_url: "https://tumuchdata.club/"
+      links:
+        - { name: "Slides", url: "/pdfs/TUMuchData_uCache.pdf" }

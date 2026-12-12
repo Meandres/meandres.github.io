@@ -1,0 +1,49 @@
+# Site settings. Restart `jekyll serve` after editing this file.
+title       : "Ilya Meignan--Masson"
+description : "Ilya Meignan--Masson, PhD candidate at TUM working on operating systems and database systems."
+url         : "https://ilya-meignan--masson.me"
+baseurl     : ""
+timezone    : Europe/Berlin
+
+# Profile shown in the page header (_layouts/default.html)
+author:
+  name        : "Ilya Meignan--Masson"
+  avatar      : "/images/moi.jpg"
+  role        : "PhD candidate in Computer Science"
+  affiliation : "Technical University of Munich (TUM)"
+  location    : "Munich, Germany"
+  email       : "ilya.meignan-masson [at] tum.de"
+  links:
+    - name: Google Scholar
+      url: "https://scholar.google.com/citations?user=BWwhJh0AAAAJ&hl=en"
+    - name: ORCID
+      url: "https://orcid.org/0009-0000-1432-1575"
+    - name: Lab
+      url: "https://dse.in.tum.de/"
+
+include:
+  - _pages
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - run_server.sh
+  - vendor
+  - .bundle
+  - .sass-cache
+  - .jekyll-cache
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from

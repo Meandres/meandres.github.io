@@ -1,0 +1,32 @@
+# Degrees, newest first. `work` lists theses and internships done during the degree.
+
+- period: "2023 – now"
+  degree: "PhD in Computer Science"
+  place: "Technical University of Munich, Germany"
+  note: "Advised by Prof. [Pramod Bhatotia](https://dse.in.tum.de/bhatotia/)."
+
+- period: "2021 – 2023"
+  degree: "Master's in Computer Science ([MoSIG](https://mosig.imag.fr/MainEn/HomePage))"
+  place: "Université Grenoble Alpes, France"
+  work:
+    - kind: "Master's thesis"
+      title: "Bridging the Performance Gap Between Converged RDMA Dataplane and Kernel-Bypass"
+      note: "Done at the [Barkhausen Institut](https://www.barkhauseninstitut.org/en/) and [TU Dresden](https://tu-dresden.de/ing/informatik/sya/professur-fuer-betriebssysteme)."
+      links:
+        - { name: "PDF", url: "/pdfs/master_thesis.pdf" }
+    - kind: "Research internship (TER)"
+      title: "Bridging the Gap Between Profiling and Monitoring in HPC Systems with Dynamically Reconfigurable Fine-Grain Data Collection"
+      note: "Done in the [DataMove team](https://team.inria.fr/datamove/), Inria."
+      links:
+        - { name: "Report", url: "/pdfs/m1_report.pdf" }
+
+- period: "2018 – 2021"
+  degree: "Bachelor's in Computer Science (Licence d'informatique)"
+  place: "Université de Bourgogne, France"
+  work:
+    - kind: "Exchange semester"
+      title: "Eötvös Loránd University (ELTE), Budapest, Hungary"
+
+- period: "2018"
+  degree: "Baccalauréat Scientifique (High school diploma)"
+  place: "Lycée Carnot, Dijon, France"

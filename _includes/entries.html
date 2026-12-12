@@ -1,0 +1,23 @@
+{%- comment -%} Renders a list of papers/reports from a _data file. {%- endcomment -%}
+{% assign me = site.author.name %}
+<ol class="entries">
+{% for p in include.items %}
+  {% assign first = p.links | first %}
+  {% if first.url contains '://' %}{% assign href = first.url %}{% else %}{% assign href = first.url | relative_url %}{% endif %}
+  <li class="entry">
+    {% if p.venue %}<span class="entry__venue">{{ p.venue }}<span class="entry__meta"><span class="entry__year">{{ p.year }}</span>{% if p.area %}<span class="area area--{{ p.area }}">[{% if p.area == "db" %}DB{% else %}Sys{% endif %}]</span>{% endif %}</span></span>{% endif %}
+    <div class="entry__body">
+      <a class="entry__title" href="{{ href }}">{{ p.title }}</a>
+      {% if p.authors %}
+        {% capture me_bold %}<strong>{{ me }}</strong>{% endcapture %}
+        <div class="entry__authors">{{ p.authors | join: ", " | replace: me, me_bold }}</div>
+        {% assign joined = p.authors | join: "" %}
+        {% if joined contains "*" %}<div class="entry__note">* Equal contribution</div>{% endif %}
+      {% endif %}
+      {% if p.note %}<div class="entry__note">{{ p.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>{% endif %}
+      {% if p.award %}<div class="entry__award">{{ p.award }}</div>{% endif %}
+      {% include links.html links=p.links %}
+    </div>
+  </li>
+{% endfor %}
+</ol>

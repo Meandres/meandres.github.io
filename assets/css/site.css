@@ -1,0 +1,271 @@
+/* Single stylesheet for the site. Colors are defined once here. */
+:root {
+  --bg: #fdfdfc;
+  --text: #1d2125;
+  --muted: #5d6670;
+  --rule: #e4e6e8;
+  --accent: #0e5aa7;
+    --award: #8a5a00;
+  --db: #1d5fc2;
+  --sys: #c25a0c;
+    --serif: "Iowan Old Style", "Charter", "Source Serif Pro", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0 auto;
+  max-width: 54rem;
+  padding: 4rem 1.5rem 3rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+
+strong { font-weight: 600; }
+
+.muted { color: var(--muted); }
+
+/* Header ------------------------------------------------------------- */
+
+.intro {
+  display: flex;
+  gap: 1.75rem;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.intro__photo {
+  flex: none;
+  width: 132px;
+  height: 132px;
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
+.intro h1 {
+  margin: 0 0 0.25rem;
+  font-family: var(--serif);
+  font-size: 2.1rem;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.intro p { margin: 0 0 0.35rem; }
+.intro__role { color: var(--text); }
+.intro__contact { color: var(--muted); font-size: 0.95rem; }
+
+.intro__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+}
+
+/* Navigation ------------------------------------------------------- */
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.nav a {
+  padding: 0.4rem 0;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  font-weight: 500;
+}
+.nav a:hover { color: var(--text); text-decoration: none; }
+.nav a[aria-current="page"] {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+
+/* Sections ----------------------------------------------------------- */
+
+.lead { margin: 0 0 1rem; }
+
+main h2 {
+  margin: 3rem 0 1.25rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+main ul { padding-left: 1.2rem; }
+main li { margin-bottom: 0.25rem; }
+main p + ul { margin-top: -0.6rem; }
+
+/* Publications and other writing ------------------------------------- */
+
+.entries { list-style: none; margin: 0; padding: 0; }
+
+.entry {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: 1rem;
+  margin-bottom: 1.6rem;
+}
+
+.entry__venue {
+  display: flex;
+  flex-direction: column;
+  padding-top: 0.1rem;
+  font-family: var(--serif);
+  font-variant: small-caps;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.entry__meta {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+}
+
+/* [DB] / [Sys] research-area tag */
+.area {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-variant: normal;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.area--db  { color: var(--db); }
+.area--sys { color: var(--sys); }
+
+.entry__year {
+  font-family: var(--sans);
+  font-variant: normal;
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--muted);
+}
+
+.entry__title {
+  display: block;
+  color: var(--text);
+  font-weight: 600;
+  line-height: 1.4;
+}
+.entry__title:hover { color: var(--accent); }
+
+.entry__authors,
+.entry__note {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.entry__authors strong { color: var(--text); }
+.entry__note { font-size: 0.85rem; }
+
+.entry__award {
+  margin-top: 0.15rem;
+  color: var(--award);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.links {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+}
+.links a + a::before {
+  content: "·";
+  display: inline-block;
+  margin: 0 0.5rem;
+  color: var(--muted);
+}
+.timeline .links { display: inline; margin-left: 0.5rem; }
+.timeline .links::before { content: "·"; margin-right: 0.5rem; color: var(--muted); }
+
+/* Talks: one line per project */
+.talks { list-style: none; padding: 0; }
+.talks li { margin-bottom: 0.5rem; }
+.talk { white-space: nowrap; }
+@media (max-width: 560px) { .talk { white-space: normal; } }
+
+/* Other writing has no venue column. */
+.entry:not(:has(.entry__venue)) { grid-template-columns: 1fr; }
+
+/* Talks and education ------------------------------------------------ */
+
+.timeline { list-style: none; margin: 0; padding: 0; }
+
+.timeline li {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.timeline__date {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  padding-top: 0.1rem;
+}
+
+.timeline__title { font-weight: 600; }
+
+.timeline--wide li { margin-bottom: 1.75rem; }
+
+/* Theses and internships, nested under a degree */
+.work {
+  margin-top: 0.9rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--rule);
+}
+.work__kind {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Footer ------------------------------------------------------------- */
+
+footer {
+  margin-top: 4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* Small screens ------------------------------------------------------ */
+
+@media (max-width: 560px) {
+  body { padding-top: 2.5rem; }
+  .intro { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .intro__photo { width: 104px; height: 104px; }
+  .entry, .timeline li { grid-template-columns: 1fr; gap: 0.2rem; }
+  .entry__venue { flex-direction: row; align-items: baseline; gap: 0.4rem; }
+}
