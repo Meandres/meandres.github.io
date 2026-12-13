@@ -3,6 +3,12 @@
 # The title links to the first entry of `links`.
 # `area` is "db" or "sys" and sets the colored tag next to the venue.
 
+- title: "Ricochet: Hardware-Accelerated Data Caching With Userspace Page Faults"
+  authors: ["Ilya Meignan--Masson", "Anton Ge", "David Schall", "Masanori Misono", "Pramod Bhatotia"]
+  venue: "SIGMOD"
+  area: db
+  year: 2027
+  
 - title: "Should Your Database Systems Use Hardware-Assisted Memory Safety Extensions in Production?"
   authors: ["Ilya Meignan--Masson*", "Martin Fink*", "Masanori Misono", "Dimitrios Stavrakakis", "Pramod Bhatotia"]
   venue: "SIGMOD"
