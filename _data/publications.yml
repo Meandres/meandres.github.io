@@ -21,7 +21,7 @@
 
 - title: "uCache: A Customizable Unikernel-based IO Cache"
   authors: ["Ilya Meignan--Masson", "Masanori Misono", "Viktor Leis", "Pramod Bhatotia"]
-  venue: "FAST"
+  venue: "USENIX FAST"
   area: sys
   year: 2026
   links:
